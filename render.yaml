@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: cove
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    # SQLite and the in-memory WebSocket hub need exactly one instance and a
+    # persistent disk. Render's free tier has neither, so use a paid plan.
+    plan: starter
+    envVars:
+      - key: COVE_DB
+        value: /var/data/cove.db
+      - key: COVE_UPLOAD_DIR
+        value: /var/data/uploads
+      - key: COVE_DEMO_LOGINS
+        value: "0"
+      - key: COVE_DEMO_PASSWORD
+        sync: false
+    disk:
+      name: cove-data
+      mountPath: /var/data
+      sizeGB: 1

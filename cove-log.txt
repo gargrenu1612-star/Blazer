@@ -1,0 +1,29 @@
+---- launch 2026-12-08T20:53:14.751Z ----
+platform=win32 bun=v26.3.0 cwd=C:\Users\Adminfix\OneDrive\Documents\freecode-fc65cc41-d21d-4ad9-8f2b-e4bf100c4a00
+port=3000 (preferred=3000)
+importing server
+uncaught: Error: EPERM: operation not permitted, mkdir 'C:'
+    at mkdirSync (unknown)
+    at C:\Users\Adminfix\OneDrive\Documents\freecode-fc65cc41-d21d-4ad9-8f2b-e4bf100c4a00\server\db.ts:10:1
+---- launch 2026-12-08T20:53:31.137Z ----
+platform=win32 bun=v26.3.0 cwd=C:\Users\Adminfix\OneDrive\Documents\freecode-fc65cc41-d21d-4ad9-8f2b-e4bf100c4a00
+port=3000 (preferred=3000)
+importing server
+uncaught: Error: EPERM: operation not permitted, mkdir 'C:'
+    at mkdirSync (unknown)
+    at C:\Users\Adminfix\OneDrive\Documents\freecode-fc65cc41-d21d-4ad9-8f2b-e4bf100c4a00\server\db.ts:10:1
+---- launch 2026-12-08T20:59:04.803Z ----
+platform=win32 bun=v26.3.0 cwd=C:\Users\Adminfix\OneDrive\Documents\freecode-fc65cc41-d21d-4ad9-8f2b-e4bf100c4a00
+port=3000 (preferred=3000)
+importing server
+server import returned
+---- launch 2026-12-09T07:17:08.029Z ----
+platform=win32 bun=v26.3.0 cwd=C:\Users\Adminfix\OneDrive\Documents\freecode-fc65cc41-d21d-4ad9-8f2b-e4bf100c4a00
+port=3000 (preferred=3000)
+importing server
+server import returned
+---- launch 2026-12-09T07:36:48.479Z ----
+platform=win32 bun=v26.3.0 cwd=C:\Users\Adminfix\OneDrive\Documents\freecode-fc65cc41-d21d-4ad9-8f2b-e4bf100c4a00
+port=3001 (preferred=3000)
+importing server
+server import returned

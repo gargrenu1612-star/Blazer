@@ -1,0 +1,24 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "cove",
+  "main": "worker/index.ts",
+  "compatibility_date": "2025-06-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "none"
+  },
+  "durable_objects": {
+    "bindings": [{ "name": "COVE", "class_name": "CoveApp" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["CoveApp"] }],
+  "vars": {
+    // Hide the "use demo account" card for everyone who is not you.
+    "COVE_DEMO_LOGINS": "0"
+  },
+  // Supplied through Project Secrets / `wrangler secret put`, never in this file.
+  "secrets": {
+    "required": ["COVE_DEMO_PASSWORD"]
+  },
+  "observability": { "enabled": true }
+}

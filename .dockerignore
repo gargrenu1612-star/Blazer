@@ -1,0 +1,16 @@
+node_modules
+dist
+dist-ssr
+data
+.git
+.gitignore
+.freecode
+.freecode-source-ready
+cove-log.txt
+*.log
+.DS_Store
+README.md
+AGENTS.md
+scripts
+start.bat
+start.sh
